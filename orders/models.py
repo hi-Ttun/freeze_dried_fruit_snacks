@@ -28,7 +28,7 @@ class Order(models.Model):
         RETURNED = "returned", "Hoàn trả"
 
     class Zone(models.TextChoices):
-        URBAN = "urban", "Nội thành TP.HCM / Hà Nội"
+        URBAN = "urban", "Nội thành TP.HCM"
         OTHER = "other", "Tỉnh thành khác"
 
     # Vòng đời đơn hàng: chỉ cho phép các bước chuyển hợp lệ.
